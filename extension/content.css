@@ -1,0 +1,163 @@
+#ai-context-explain-button {
+  position: absolute;
+  z-index: 2147483646;
+  min-width: 88px;
+  height: 34px;
+  border: 0;
+  border-radius: 8px;
+  background: #111827;
+  color: #ffffff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.22);
+  cursor: pointer;
+  font: 600 13px/1 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html.ai-context-page-shifted {
+  margin-right: min(420px, calc(100vw - 24px)) !important;
+  transition: margin-right 180ms ease !important;
+}
+
+html.ai-context-page-shifted body {
+  max-width: 100% !important;
+}
+
+#ai-context-explain-button:hover {
+  background: #0f766e;
+}
+
+#ai-context-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 2147483647;
+  display: flex;
+  width: min(420px, calc(100vw - 24px));
+  height: 100vh;
+  box-sizing: border-box;
+  flex-direction: column;
+  gap: 16px;
+  padding: 18px;
+  border-left: 1px solid #d8dee8;
+  background: #f8fafc;
+  color: #111827;
+  box-shadow: -16px 0 40px rgba(15, 23, 42, 0.18);
+  font: 14px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  transform: translateX(105%);
+  transition: transform 180ms ease;
+}
+
+#ai-context-sidebar.ai-context-sidebar--open {
+  transform: translateX(0);
+}
+
+#ai-context-sidebar * {
+  box-sizing: border-box;
+}
+
+.ai-context-sidebar__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.ai-context-sidebar__header h2,
+.ai-context-sidebar__header p {
+  margin: 0;
+}
+
+.ai-context-sidebar__header h2 {
+  color: #111827;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.ai-context-sidebar__eyebrow,
+.ai-context-sidebar__label {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.ai-context-sidebar__close {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 auto;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #374151;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.ai-context-sidebar__selection {
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.ai-context-sidebar__selection blockquote {
+  max-height: 132px;
+  margin: 8px 0 0;
+  overflow: auto;
+  padding: 12px;
+  border-left: 3px solid #0f766e;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1f2937;
+}
+
+.ai-context-sidebar__result {
+  min-height: 0;
+  overflow: auto;
+  padding-right: 2px;
+}
+
+.ai-context-sidebar__answer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ai-context-sidebar__answer h3 {
+  margin: 8px 0 0;
+  color: #0f172a;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.ai-context-sidebar__answer p {
+  margin: 0;
+  color: #334155;
+}
+
+.ai-context-sidebar__loading,
+.ai-context-sidebar__notice {
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  background: #eff6ff;
+  color: #075985;
+  padding: 10px 12px;
+}
+
+.ai-context-sidebar__notice {
+  border-color: #fde68a;
+  background: #fffbeb;
+  color: #92400e;
+}
+
+.ai-context-sidebar__answer details {
+  margin-top: 10px;
+  color: #475569;
+}
+
+@media (max-width: 900px) {
+  html.ai-context-page-shifted {
+    margin-right: 0 !important;
+  }
+}
