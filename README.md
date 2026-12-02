@@ -109,8 +109,3 @@ The extension sends selected text and page context, plus the page title and URL,
 - Mock fallback can hide a backend/model failure behind a usable-looking response; inspect the technical detail in the sidebar.
 - This repository does not yet include automated tests, a license, or a packaged Chrome Web Store release.
 
-<div align="center">
-
-*Built as a local-first reading assistant prototype.*
-
-</div>
